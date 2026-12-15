@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "site": "endulzatudia",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
